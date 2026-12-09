@@ -59,19 +59,7 @@ Other Interests
 <img src="https://img.shields.io/badge/3D_Design-FF00CC?style=for-the-badge&logo=blender&logoColor=white" />
 </p>
 
-📊 GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=taha8809&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD00FF&text_color=FFFFFF&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taha8809&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=taha8809&theme=midnight-purple&hide_border=true&background=0D1117&ring=BD00FF&fire=00E5FF&currStreakLabel=00E5FF" width="75%" />
-
-</div>
 
 🚀 Featured Projects
 
