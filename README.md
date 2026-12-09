@@ -47,7 +47,7 @@ Android Development
 Tools & Technologies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,linux,arduino,raspberrypi,blender,vscode,idea&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,arduino,raspberrypi,vscode,idea&theme=dark" />
 </p>
 
 Other Interests
