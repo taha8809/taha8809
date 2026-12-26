@@ -85,9 +85,7 @@ Focus: Android Development · Music Playback · UI/UX
 
 My personal portfolio website showcasing my projects, skills, and development journey.
 
-Technologies: HTML · CSS · JavaScript
-
-Visit Portfolio
+<a href="https://d-taj.github.io/TahaTaj/">Visit my portfolio (my personal website)</a>
 
 🐍 Contribution Snake
 
