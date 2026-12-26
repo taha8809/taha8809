@@ -79,7 +79,9 @@ Other Interests
 
 An Android music player application built with Kotlin and Jetpack Compose.
 
-Focus: Android Development · Music Playback · UI/UX
+Focus: Android Development · Music Playback · UI/UX <br>
+
+<a href="https://github.com/taha8809/MelodyLand">Click to view</a>
 
 🌐 Personal Portfolio
 
